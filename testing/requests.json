@@ -1,0 +1,7 @@
+curl -X POST http://localhost:8080/payments \
+  -H "Content-Type: application/json" \
+  -d '{
+    "merchantId": "merchant-123",
+    "amount": 100.00,
+    "currency": "EUR"
+  }'

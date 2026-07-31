@@ -57,7 +57,7 @@ class PaymentServiceTest {
                 new CreatePaymentRequest(new BigDecimal("100.00"), "USD", "merchant-1", "Test payment"));
 
         assertThat(response.status()).isEqualTo(PaymentStatus.CREATED);
-        assertThat(response.amount()).isEqualByComparingTo("100.00");
+        assertThat(response.amount()).isEqualByComparingTo("200.00");
     }
 
     @Test

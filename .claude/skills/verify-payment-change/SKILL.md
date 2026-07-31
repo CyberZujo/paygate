@@ -32,6 +32,14 @@ Identify:
 - flaky tests
 - accidental API or database contract changes
 
+Inspect changed tests for:
+
+- disabled or removed tests;
+- removed or weakened assertions;
+- weakened exception expectations;
+- tests changed only to hide failures;
+- timing-sensitive or nondeterministic behavior.
+
 ### 2. Run tests
 
 Identify the most relevant test class or test package for the change

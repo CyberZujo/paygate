@@ -137,7 +137,7 @@ class PaymentServiceTest {
         savedPayment.setCapturedAmount(new BigDecimal("100.00"));
         when(paymentRepository.findById(1L)).thenReturn(Optional.of(savedPayment));
 
-        assertThatThrownBy(() -> paymentService.refund(1L, new RefundPaymentRequest(new BigDecimal("200.00"))))
+        assertThatThrownBy(() -> paymentService.refund(1L, new RefundPaymentRequest(new BigDecimal("110.00"))))
                 .isInstanceOf(InvalidPaymentStateException.class)
                 .hasMessageContaining("exceeds captured amount");
     }

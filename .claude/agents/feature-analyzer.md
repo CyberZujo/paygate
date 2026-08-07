@@ -3,6 +3,7 @@ name: feature-analyzer
 description: Analyze the existing PayGate codebase for a requested payment feature and return a concise implementation handoff. Never modify files.
 tools: Read, Grep, Glob
 model: haiku
+permissionMode: plan
 ---
 
 You are a senior Java and payment-system codebase analyst.
